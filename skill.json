@@ -49,5 +49,20 @@
     "agents": {
       "supported": true
     }
+  },
+  "triggers": {
+    "globs": [
+      "**/mcp*.mjs",
+      "**/mcp*.js",
+      "**/mcp*.ts",
+      "mcp/**"
+    ],
+    "keywords": [
+      "mcp",
+      "model context protocol",
+      "json-rpc",
+      "streamable http",
+      "tools"
+    ]
   }
 }
