@@ -1,13 +1,13 @@
 {
   "$schema": "https://skillsilk.com/schemas/v1/skill.schema.json",
   "schemaVersion": "1",
-  "name": "skill-silk/mcp-services",
+  "name": "skillsilk/mcp-services",
   "version": "1.0.0",
   "title": "Model Context Protocol (MCP) Services",
   "visibility": "public",
   "description": "Canonical Model Context Protocol (MCP) server standard required for every service: zero-dependency stateless Streamable HTTP (/mcp) JSON-RPC 2.0 on ARM64 Lambda, AWS Cognito RS256 / scoped PAT auth, RFC 9728 discovery, multi-tenant isolation, tool safety annotations, zero key exposure, and compact LLM-friendly outputs. Use when designing, adding, or updating MCP endpoints, tools, or resources for any service.",
   "license": "MIT",
-  "repository": "https://github.com/skill-silk/mcp-services",
+  "repository": "https://github.com/skillsilk/mcp-services",
   "keywords": [
     "mcp",
     "json-rpc",
