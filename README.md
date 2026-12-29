@@ -1,4 +1,4 @@
-# Model Context Protocol (MCP) Services (`willitscale/mcp-services`)
+# Model Context Protocol (MCP) Services (`skill-silk/mcp-services`)
 
 > **Visibility:** Public Skill Silk package (`"visibility": "public"`) · License: MIT
 
@@ -17,11 +17,11 @@ Canonical Model Context Protocol (MCP) server standard required for every servic
 Install directly from Skill Silk:
 
 ```bash
-silk add willitscale/mcp-services
+silk add skill-silk/mcp-services
 ```
 
 ## Publishing / Syncing
 
-1. Push this repository to a **public** GitHub repository at `https://github.com/willitscale/mcp-services`.
+1. Push this repository to a **public** GitHub repository at `https://github.com/skill-silk/mcp-services`.
 2. In your Skill Silk dashboard, link the repository with `skillPath: "."`.
 3. Trigger **Sync Now** or push/release to publish immutable public archives.
